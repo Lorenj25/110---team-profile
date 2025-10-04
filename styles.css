@@ -1,0 +1,20 @@
+body {
+    background: #050505; /* light gray background */
+}
+
+.hero {
+    background: linear-gradient(to right, #111111, #374151); /* black → dark gray */
+}
+
+.team-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.badge {
+    background: #111111; /* black badge */
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | TeamPro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-200 md:bg-gray-300 text-gray-800">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/90 backdrop-blur-md shadow-md">
+    <nav class="flex justify-between items-center px-8 py-4">
+      <div class="text-2xl font-bold text-gray-100 tracking-wide">TeamPro</div>
+      <div class="hidden md:flex space-x-10 text-lg">
+        <a href="home.html" class="text-yellow-400 font-medium">Home</a>
+        <a href="team.html" class="text-gray-300 hover:text-yellow-400 transition">Team</a>
+        <a href="services.html" class="text-gray-300 hover:text-yellow-400 transition">Services</a>
+        <a href="contact.html" class="text-gray-300 hover:text-yellow-400 transition">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Full Image -->
+  <section class="relative min-h-screen flex items-center justify-center text-white">
+    <!-- Fullscreen Image -->
+    <img src="us.jpeg" alt="TeamPro Group" class="absolute inset-0 w-full h-full object-cover -z-10">
+
+    <!-- Black + Grayish Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-gray-900/70 to-gray-800/60 -z-10"></div>
+
+    <!-- Text -->
+    <div class="text-center px-6">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight drop-shadow-lg">
+        Welcome to <span class="text-yellow-400">TeamPro</span>
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 mb-8 drop-shadow-md">
+        We build excellence together. Explore our team, services, and projects designed to help you succeed.
+      </p>
+      <a href="services.html" class="inline-block bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">
+        Get Started
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-400 py-6">
+    <div class="text-center text-sm">
+      <p>&copy; 2025 TeamPro. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
